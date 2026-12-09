@@ -1,0 +1,9 @@
+kagglehub
+pandas
+numpy
+scikit-learn
+cvxpy
+optuna
+matplotlib
+seaborn
+ipykernel
